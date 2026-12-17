@@ -1,7 +1,7 @@
 [
   {
     "kind": "youtube#channel",
-    "etag": "GtL3blRZ6bDGXuPUEcZhg4y7J3A",
+    "etag": "P3x3HVrXuw-hiHCLCXXiQxJ2m-s",
     "id": "UCSMOQeBJ2RAnuFungnQOxLg",
     "snippet": {
       "title": "Blender",
@@ -37,7 +37,7 @@
       }
     },
     "statistics": {
-      "viewCount": "136149214",
+      "viewCount": "136154256",
       "subscriberCount": "1260000",
       "hiddenSubscriberCount": false,
       "videoCount": "1599"
